@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Music Hub</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #111;
+        color: white;
+        margin: 0;
+    }
+    header {
+        background: #1db954;
+        padding: 20px;
+        text-align: center;
+    }
+    section {
+        padding: 20px;
+    }
+    .card {
+        background: #222;
+        padding: 15px;
+        margin: 15px 0;
+        border-radius: 8px;
+    }
+    a {
+        color: #1db954;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    footer {
+        background: #000;
+        text-align: center;
+        padding: 10px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🎧 Music Hub</h1>
+    <p>Discover & Download Music Legally</p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>Free Music Downloads</h2>
+        <p>Download royalty-free music for videos & projects.</p>
+        <a href="https://pixabay.com/music/" target="_blank">Go to Free Music</a>
+    </div>
+
+    <div class="card">
+        <h2>Audiomack</h2>
+        <p>Stream and download songs legally.</p>
+        <a href="https://audiomack.com" target="_blank">Visit Audiomack</a>
+    </div>
+
+    <div class="card">
+        <h2>Boomplay</h2>
+        <p>Popular African music platform.</p>
+        <a href="https://www.boomplay.com" target="_blank">Visit Boomplay</a>
+    </div>
+
+    <div class="card">
+        <h2>SoundCloud</h2>
+        <p>Some artists allow free downloads.</p>
+        <a href="https://soundcloud.com" target="_blank">Visit SoundCloud</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Music Hub | Legal Downloads Only</p>
+</footer>
+
+</body>
+</html>
